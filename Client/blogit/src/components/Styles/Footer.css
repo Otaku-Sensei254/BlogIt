@@ -1,0 +1,11 @@
+.footer {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: teal;
+  padding: 10px 20px;
+}
+.footer-pic {
+  height: 60px;
+}

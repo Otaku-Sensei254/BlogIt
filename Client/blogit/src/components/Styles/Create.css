@@ -1,0 +1,69 @@
+.write {
+  display: flex;
+  margin-top: 25px;
+  gap: 20px;
+  max-width: 1024px;
+  margin-left: 5rem;
+  padding: 10px 20px;
+}
+.content {
+  flex: 5;
+  flex-direction: column;
+  gap: 20px;
+}
+.content input {
+  padding: 10px;
+  width: 97.5%;
+  margin-bottom: 10px;
+}
+.writeMenu {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.editorBox {
+  width: 100%;
+  height: 300px;
+}
+.editor {
+  height: 100%;
+  border: none;
+}
+.writeMenu {
+  max-width: 300px;
+  align-items: center;
+  justify-content: center;
+}
+.item {
+  border: 1px grey solid;
+  padding: 10px 10px;
+  justify-content: center;
+  align-items: center;
+}
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+button:nth-child(1) {
+  color: orange;
+  border: 1px solid orange;
+  padding: 4px 4px;
+  background: white;
+  font-size: 16px;
+  outline: none;
+  cursor: pointer;
+}
+button:nth-child(2) {
+  padding: 4px 4px;
+  outline: none;
+  background: rgba(34, 255, 0, 0.861);
+  border: black 1px solid;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.catergories {
+  display: flex;
+  flex-wrap: wrap;
+}

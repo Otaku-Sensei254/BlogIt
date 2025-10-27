@@ -1,0 +1,89 @@
+.Home {
+  max-width: 1024px;
+  position: relative;
+  left: 5rem;
+}
+.posts {
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+}
+.post {
+  display: flex;
+  gap: 60px;
+}
+.post:nth-child(2n + 1) {
+  flex-direction: row-reverse;
+}
+.post-img {
+  position: relative;
+  flex: 3;
+}
+.post-img:nth-child(2n + 2):after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: orange;
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  z-index: -1;
+}
+.post-img:nth-child(2n + 1):after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: orange;
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  z-index: -1;
+}
+.post-img img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+}
+.post-img img:hover {
+  transform: translateY(-0.5rem);
+  transition: 2s;
+}
+.content {
+  text-align: justify;
+  width: 500px;
+  flex: 3;
+  p {
+    font-size: 18px;
+    font-weight: 400;
+  }
+  .link {
+    color: black;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .button {
+    padding: 10px 15px;
+    cursor: pointer;
+
+    outline: none;
+    font-weight: 600;
+    border: 1px white solid;
+    color: white;
+  }
+  .button:hover {
+    border: 2px orange solid;
+    color: black;
+  }
+  .button a {
+    background: transparent;
+    color: white;
+    text-decoration: none;
+  }
+  .button a:hover {
+    color: orange;
+    background: white;
+  }
+}
